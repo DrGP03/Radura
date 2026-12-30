@@ -10,7 +10,7 @@ Radura è un’app open source che accompagna brevi momenti di pratica con istru
 
 ## Prova Radura
 
-[Apri la demo nel browser](https://drgp03.github.io/Radura/demo.html) e prova tutte e dieci le pratiche senza installare l’app. Il Diario è disponibile solo nell’app completa. I progressi della demo si azzerano quando ricarichi la pagina.
+[Apri la demo nel browser](https://drgp03.github.io/Radura/demo.html) e prova tutte e dieci le pratiche senza installare l’app. La demo non include il Diario né la sezione Progressi.
 
 ## Per iniziare
 
