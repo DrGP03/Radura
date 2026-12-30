@@ -8,6 +8,10 @@ Radura è un’app open source che accompagna brevi momenti di pratica con istru
 
 [Sito di Radura](https://drgp03.github.io/Radura/) · [Scarica l’APK](docs/Radura-1.0.apk?raw=true) · [Sorgenti Android](docs/Radura-sorgenti.zip?raw=true) · [Guida e bibliografia APA 7](GUIDA.md)
 
+## Prova Radura
+
+[Apri la demo nel browser](https://drgp03.github.io/Radura/demo.html) e prova tutte e dieci le pratiche senza installare l’app. Il Diario è disponibile solo nell’app completa. I progressi della demo si azzerano quando ricarichi la pagina.
+
 ## Per iniziare
 
 1. Apri il file APK su Android e segui le istruzioni di installazione. Se hai già una versione con la stessa firma, installa l’aggiornamento senza disinstallare l’app per conservare i dati.
