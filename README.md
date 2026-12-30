@@ -4,7 +4,7 @@
 
 ![Paesaggio illustrato di Radura](docs/radura.svg)
 
-Radura accompagna brevi momenti di pratica con istruzioni scritte, un timer e una guida visiva. Funziona offline, senza account, su Android 8 o successivo con Android System WebView aggiornato.
+Radura è un’app open source che accompagna brevi momenti di pratica con istruzioni scritte, un timer e una guida visiva. Funziona offline, senza account, su Android 8 o successivo con Android System WebView aggiornato.
 
 [Sito di Radura](https://drgp03.github.io/Radura/) · [Scarica l’APK](docs/Radura-1.0.apk?raw=true) · [Sorgenti Android](docs/Radura-sorgenti.zip?raw=true) · [Guida e bibliografia APA 7](GUIDA.md)
 
@@ -30,6 +30,12 @@ Radura non può sostituire un percorso terapeutico né le indicazioni di uno psi
 ## Sviluppo
 
 Il progetto Android si apre dalla radice del repository. Le istruzioni di compilazione sono nella [guida](GUIDA.md). La cartella [docs](docs/) contiene il sito statico per GitHub Pages. Apri [index.html](docs/index.html) in un browser per consultare il sito offline. Non sono incluse chiavi di firma.
+
+## Licenza
+
+Il codice sorgente di Radura è distribuito con [licenza MIT](LICENSE). Puoi usarlo, modificarlo e distribuirlo anche a fini commerciali, conservando l’avviso di copyright e il testo della licenza nelle copie o nelle parti sostanziali del software.
+
+Copyright © 2026 Giovanni Paradiso
 
 ## Crediti
 
